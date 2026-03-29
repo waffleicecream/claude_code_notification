@@ -1,0 +1,12 @@
+config.yaml
+sounds/*.wav
+sounds/*.mp3
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.claude/settings.local.json
+*.log

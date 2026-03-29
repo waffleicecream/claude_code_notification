@@ -1,0 +1,10 @@
+sounds_dir: "./sounds"          # relative path to sounds folder inside the project
+cost_threshold_usd: 1.00        # alert when session spend crosses this
+python_path: "python3"          # or "python" depending on environment
+mute_all: false                 # set true to silence all sounds
+muted: []                       # silence specific events, e.g. ["cost", "error"]
+sounds:
+  done: "task-complete.wav"     # plays when Claude Code finishes a task
+  permission: "ding.wav"        # plays when Claude Code needs permission
+  error: "buzzer.wav"           # plays when a tool call fails
+  cost: "cash-register.wav"     # plays when session spend crosses threshold
